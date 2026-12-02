@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "templateSource": "VN Bueno Site Factory",
+  "demonstration": true,
+  "approvedForPublication": false,
+  "generatedAt": "2026-12-02",
+  "project": {
+    "segment": "gym",
+    "style": "bold",
+    "type": "institutional",
+    "displayName": "Felipe"
+  },
+  "presentation": {
+    "approved": false,
+    "phone": null,
+    "instagram": null,
+    "address": null,
+    "hours": null,
+    "services": null,
+    "heroImage": null,
+    "barberPrices": {
+      "beard": null,
+      "brows": null,
+      "simple": null,
+      "complete": null
+    }
+  },
+  "verification": {
+    "status": "pending",
+    "source": null,
+    "verifiedAt": null
+  },
+  "verified": {
+    "company": null,
+    "segment": null,
+    "city": null,
+    "phone": null,
+    "website": null,
+    "instagram": null,
+    "services": null
+  },
+  "pendingFields": [
+    "company",
+    "segment",
+    "city",
+    "phone",
+    "website",
+    "instagram",
+    "services"
+  ]
+}
